@@ -2,7 +2,7 @@ import { serve } from "@hono/node-server";
 import { Hono } from "hono";
 import { Airbox } from "@airboxhq/api";
 
-const client = new Airbox(process.env.WHATSAPP_API_KEY);
+const client = new Airbox(process.env.AIRBOX_API_KEY);
 const app = new Hono();
 
 app.post("/send-text", async (c) => {
